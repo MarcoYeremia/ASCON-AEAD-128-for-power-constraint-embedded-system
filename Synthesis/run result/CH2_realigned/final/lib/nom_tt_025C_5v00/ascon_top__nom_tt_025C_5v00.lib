@@ -31,30 +31,30 @@ library (ascon_top) {
   }
 
   cell ("ascon_top") {
-    area : 1066089.875 
+    area : 1182120.000 
     is_macro_cell : true;
     pin("clk") {
       direction : input;
       clock : true;
-      capacitance : 0.1594;
+      capacitance : 0.1377;
       timing() {
         timing_sense : positive_unate;
         timing_type : min_clock_tree_path;
 	cell_rise(scalar) {
-          values("2.03131");
+          values("1.99493");
 	}
 	cell_fall(scalar) {
-          values("1.91833");
+          values("1.90424");
 	}
       }
       timing() {
         timing_sense : positive_unate;
         timing_type : max_clock_tree_path;
 	cell_rise(scalar) {
-          values("2.23552");
+          values("2.13832");
 	}
 	cell_fall(scalar) {
-          values("2.13971");
+          values("2.05940");
 	}
       }
     }
@@ -64,159 +64,159 @@ library (ascon_top) {
     }
     pin("clk_PU") {
       direction : output;
-      capacitance : 0.0011;
+      capacitance : 0.0010;
     }
     pin("cs_n") {
       direction : input;
-      capacitance : 0.0056;
+      capacitance : 0.0068;
       timing() {
         related_pin : "clk";
         timing_type : hold_rising;
 	rise_constraint(scalar) {
-          values("-0.62847");
+          values("-0.68554");
 	}
 	fall_constraint(scalar) {
-          values("-0.67478");
+          values("-0.72811");
 	}
       }
       timing() {
         related_pin : "clk";
         timing_type : setup_rising;
 	rise_constraint(scalar) {
-          values("0.84858");
+          values("0.90595");
 	}
 	fall_constraint(scalar) {
-          values("0.97224");
+          values("1.02577");
 	}
       }
     }
     pin("cs_n_PD") {
       direction : output;
-      capacitance : 0.0013;
+      capacitance : 0.0012;
     }
     pin("cs_n_PU") {
       direction : output;
-      capacitance : 0.0012;
+      capacitance : 0.0010;
     }
     pin("miso_CS") {
       direction : output;
-      capacitance : 0.0039;
+      capacitance : 0.0021;
     }
     pin("miso_IE") {
       direction : output;
-      capacitance : 0.0023;
+      capacitance : 0.0025;
     }
     pin("miso_IN") {
       direction : input;
-      capacitance : 0.0082;
+      capacitance : 0.0056;
     }
     pin("miso_OE") {
       direction : output;
-      capacitance : 0.0054;
+      capacitance : 0.0019;
     }
     pin("miso_OUT") {
       direction : output;
-      capacitance : 0.0044;
+      capacitance : 0.0022;
       timing() {
         related_pin : "clk";
         timing_type : rising_edge;
 	cell_rise(template_1) {
           index_1("0.00100,  0.00595,  0.02332,  0.05650,  0.10820,  0.18070,  0.27610,  0.39640,  0.54310,  0.71810");
-          values("4.01309,4.03084,4.08656,4.18861,4.34857,4.57363,4.87007,5.24307,5.69819,6.24307");
+          values("4.06456,4.08230,4.13804,4.24012,4.40010,4.62520,4.92163,5.29463,5.74972,6.29463");
 	}
 	rise_transition(template_1) {
           index_1("0.00100,  0.00595,  0.02332,  0.05650,  0.10820,  0.18070,  0.27610,  0.39640,  0.54310,  0.71810");
-          values("0.06607,0.09068,0.17862,0.35661,0.64086,1.04163,1.56788,2.22912,3.03824,4.00212");
+          values("0.06595,0.09058,0.17858,0.35661,0.64087,1.04171,1.56790,2.22910,3.03820,4.00210");
 	}
 	cell_fall(template_1) {
           index_1("0.00100,  0.00595,  0.02332,  0.05650,  0.10820,  0.18070,  0.27610,  0.39640,  0.54310,  0.71810");
-          values("3.78545,3.80374,3.85406,3.93109,4.03778,4.18119,4.36848,4.60469,4.89269,5.23569");
+          values("3.82640,3.84468,3.89502,3.97205,4.07873,4.22215,4.40943,4.64565,4.93365,5.27665");
 	}
 	fall_transition(template_1) {
           index_1("0.00100,  0.00595,  0.02332,  0.05650,  0.10820,  0.18070,  0.27610,  0.39640,  0.54310,  0.71810");
-          values("0.07234,0.09133,0.14637,0.24384,0.39897,0.62736,0.93709,1.32787,1.80800,2.38174");
+          values("0.07234,0.09132,0.14637,0.24385,0.39897,0.62735,0.93707,1.32784,1.80800,2.38168");
 	}
       }
     }
     pin("miso_PD") {
       direction : output;
-      capacitance : 0.0030;
+      capacitance : 0.0021;
     }
     pin("miso_PDRV0") {
       direction : output;
-      capacitance : 0.0043;
+      capacitance : 0.0022;
     }
     pin("miso_PDRV1") {
       direction : output;
-      capacitance : 0.0053;
+      capacitance : 0.0023;
     }
     pin("miso_PU") {
       direction : output;
-      capacitance : 0.0046;
+      capacitance : 0.0033;
     }
     pin("miso_SL") {
       direction : output;
-      capacitance : 0.0045;
+      capacitance : 0.0030;
     }
     pin("mosi") {
       direction : input;
-      capacitance : 0.0061;
+      capacitance : 0.0038;
       timing() {
         related_pin : "clk";
         timing_type : hold_rising;
 	rise_constraint(scalar) {
-          values("-0.30334");
+          values("-0.52299");
 	}
 	fall_constraint(scalar) {
-          values("-0.15066");
+          values("-0.36319");
 	}
       }
       timing() {
         related_pin : "clk";
         timing_type : setup_rising;
 	rise_constraint(scalar) {
-          values("0.50324");
+          values("0.73307");
 	}
 	fall_constraint(scalar) {
-          values("0.43328");
+          values("0.66336");
 	}
       }
     }
     pin("mosi_PD") {
       direction : output;
-      capacitance : 0.0037;
+      capacitance : 0.0012;
     }
     pin("mosi_PU") {
       direction : output;
-      capacitance : 0.0033;
+      capacitance : 0.0009;
     }
     pin("rst") {
       direction : input;
-      capacitance : 0.0286;
+      capacitance : 0.0044;
       timing() {
         related_pin : "clk";
         timing_type : hold_rising;
 	rise_constraint(scalar) {
-          values("-3.85343");
+          values("-1.03798");
 	}
 	fall_constraint(scalar) {
-          values("-1.79952");
+          values("1.36759");
 	}
       }
       timing() {
         related_pin : "clk";
         timing_type : setup_rising;
 	rise_constraint(scalar) {
-          values("9.16835");
+          values("4.76205");
 	}
 	fall_constraint(scalar) {
-          values("9.16829");
+          values("4.87396");
 	}
       }
     }
     pin("rst_PD") {
       direction : output;
-      capacitance : 0.0014;
+      capacitance : 0.0016;
     }
     pin("rst_PU") {
       direction : output;
@@ -224,35 +224,35 @@ library (ascon_top) {
     }
     pin("sclk") {
       direction : input;
-      capacitance : 0.0082;
+      capacitance : 0.0040;
       timing() {
         related_pin : "clk";
         timing_type : hold_rising;
 	rise_constraint(scalar) {
-          values("-0.64768");
+          values("-0.70444");
 	}
 	fall_constraint(scalar) {
-          values("-0.45476");
+          values("-0.50690");
 	}
       }
       timing() {
         related_pin : "clk";
         timing_type : setup_rising;
 	rise_constraint(scalar) {
-          values("0.86178");
+          values("0.91916");
 	}
 	fall_constraint(scalar) {
-          values("0.76255");
+          values("0.82195");
 	}
       }
     }
     pin("sclk_PD") {
       direction : output;
-      capacitance : 0.0015;
+      capacitance : 0.0011;
     }
     pin("sclk_PU") {
       direction : output;
-      capacitance : 0.0015;
+      capacitance : 0.0012;
     }
   }
 
