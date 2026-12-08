@@ -185,7 +185,7 @@ if { [info commands ::_orig_pdngen] == "" } {
     rename ::pdngen ::_orig_pdngen
     proc ::pdngen { args } {
         uplevel 1 [list ::_orig_pdngen {*}$args]
-        add_west_bridge_post_pdn $::env(GND_NET) 16.36 88.64
-        add_west_bridge_post_pdn $::env(VDD_NET) 716.36 788.64
+        add_west_bridge_post_pdn $::env(GND_NET) 6.36 78.64
+        add_west_bridge_post_pdn $::env(VDD_NET) 706.36 778.64
     }
 }
