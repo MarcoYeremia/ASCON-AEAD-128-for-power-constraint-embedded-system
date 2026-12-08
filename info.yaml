@@ -17,7 +17,7 @@ project:
   discord: "Maco, Kennnnn, Arch, lelektro"
   description: "Hardware implementation of Ascon AEAD 128 cryptography with SPI interface"
   top_module: "ascon_top"
-  gds_file: "Synthesis/run result/RUN_2026-11-13_11-57-11/final/gds/ascon_top.gds"
+  gds_file: "Synthesis/run_result/CH2_realigned/final/gds/ascon_top.gds"
   lvs_config: "lvs_config.json"
   gf_def_ready: true        # data ready for def generation with global foundries' pad frame
   ws_def_ready: true        # data ready for def generation with wafer space pad frame
